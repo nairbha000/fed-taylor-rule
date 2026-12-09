@@ -1,0 +1,165 @@
+{
+  "data_end": {
+    "policy_inputs": "2026-10",
+    "yields": "2026-12"
+  },
+  "latest": {
+    "ff": 3.88,
+    "core_pce_yoy": 3.26,
+    "u": 4.1,
+    "u_star": 4.39,
+    "taylor": 6.18,
+    "balanced": 6.47,
+    "dev": -2.3,
+    "taylor_by_r_star": {
+      "0.5": 4.68,
+      "1.0": 5.18,
+      "2.0": 6.18
+    }
+  },
+  "months_more_than_2pts_below_rule": 105,
+  "months_total": 441,
+  "episodes": [
+    {
+      "episode": "1990-2002",
+      "months": 156,
+      "avg_ff": 4.86,
+      "avg_taylor": 4.19,
+      "avg_dev": 0.68,
+      "avg_dev_floor": 0.68,
+      "min_dev": -2.27,
+      "min_dev_date": "2002-09"
+    },
+    {
+      "episode": "2003-2005",
+      "months": 36,
+      "avg_ff": 1.9,
+      "avg_taylor": 3.39,
+      "avg_dev": -1.5,
+      "avg_dev_floor": -1.5,
+      "min_dev": -2.58,
+      "min_dev_date": "2004-06"
+    },
+    {
+      "episode": "2006-2008",
+      "months": 36,
+      "avg_ff": 3.97,
+      "avg_taylor": 4.33,
+      "avg_dev": -0.36,
+      "avg_dev_floor": -0.36,
+      "min_dev": -1.89,
+      "min_dev_date": "2008-04"
+    },
+    {
+      "episode": "2009-2015 (ZLB)",
+      "months": 84,
+      "avg_ff": 0.13,
+      "avg_taylor": 0.25,
+      "avg_dev": -0.12,
+      "avg_dev_floor": -0.72,
+      "min_dev": -2.41,
+      "min_dev_date": "2015-09"
+    },
+    {
+      "episode": "2016-2019",
+      "months": 48,
+      "avg_ff": 1.35,
+      "avg_taylor": 3.88,
+      "avg_dev": -2.53,
+      "avg_dev_floor": -2.53,
+      "min_dev": -3.13,
+      "min_dev_date": "2017-02"
+    },
+    {
+      "episode": "2020-2021",
+      "months": 24,
+      "avg_ff": 0.23,
+      "avg_taylor": 2.34,
+      "avg_dev": -2.11,
+      "avg_dev_floor": -3.07,
+      "min_dev": -9.09,
+      "min_dev_date": "2021-12"
+    },
+    {
+      "episode": "2022",
+      "months": 12,
+      "avg_ff": 1.68,
+      "avg_taylor": 9.83,
+      "avg_dev": -8.15,
+      "avg_dev_floor": -8.15,
+      "min_dev": -9.88,
+      "min_dev_date": "2022-03"
+    },
+    {
+      "episode": "2023-2026",
+      "months": 45,
+      "avg_ff": 4.56,
+      "avg_taylor": 6.31,
+      "avg_dev": -1.75,
+      "avg_dev_floor": -1.75,
+      "min_dev": -5.11,
+      "min_dev_date": "2023-01"
+    }
+  ],
+  "reaction_function_1990_2008": {
+    "n_quarters": 74.0,
+    "rho": 0.848,
+    "b_pi": 0.2,
+    "b_y": 0.171,
+    "lr_pi": 1.315,
+    "lr_pi_se": 0.457,
+    "lr_y": 1.129,
+    "r2": 0.94,
+    "half_life_q": 4.208
+  },
+  "inversions": [
+    {
+      "start": "1978-09",
+      "end": "1982-06",
+      "min_slope": -2.14,
+      "next_recession": "1980-01",
+      "lead_months": 16.0
+    },
+    {
+      "start": "1989-01",
+      "end": "1989-09",
+      "min_slope": -0.32,
+      "next_recession": "1990-07",
+      "lead_months": 18.0
+    },
+    {
+      "start": "2000-02",
+      "end": "2000-12",
+      "min_slope": -0.41,
+      "next_recession": "2001-03",
+      "lead_months": 13.0
+    },
+    {
+      "start": "2006-02",
+      "end": "2007-03",
+      "min_slope": -0.15,
+      "next_recession": "2007-12",
+      "lead_months": 22.0
+    },
+    {
+      "start": "2022-07",
+      "end": "2024-08",
+      "min_slope": -0.93,
+      "next_recession": NaN,
+      "lead_months": NaN
+    }
+  ],
+  "two_year_predicts_12m_ff_change": {
+    "n": 431.0,
+    "beta": 1.28,
+    "beta_se": 0.288,
+    "r2": 0.308,
+    "corr": 0.555,
+    "direction_hit": 0.664
+  },
+  "sahm_max_after_2022_inversion": 0.57,
+  "unemployment_range_after_2022_inversion": [
+    3.4,
+    4.5
+  ]
+}
