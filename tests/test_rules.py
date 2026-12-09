@@ -63,3 +63,8 @@ def test_known_inversions_found(df):
 def test_two_year_spread_predicts_direction(df):
     r = A.two_year_predicts_path(df)
     assert r["beta"] > 0 and r["direction_hit"] > 0.5
+
+
+def test_two_year_spread_works_out_of_sample(df):
+    r = A.two_year_out_of_sample(df)
+    assert r["oos_r2"] > 0 and r["direction_hit_when_rates_moved"] > 0.5

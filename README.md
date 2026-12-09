@@ -12,7 +12,7 @@ How closely has the Federal Reserve followed a simple policy rule, how fast does
 | Largest gap | **9.9 pts** below the rule in March 2022 (fed funds 0.2% vs. a rule rate near 10%) |
 | 2003–2005 ("too low for too long") | Fed funds averaged **1.5 pts** below the rule |
 | Reaction function, 1990–2008 (74 quarters) | Long-run inflation response **1.32** (SE 0.46, 95% CI 0.42–2.21). The point estimate is above 1, but the data can't rule out a response of 1 or less (one-sided p = 0.25), so this does not prove the Taylor principle held. Smoothing ρ = 0.85, a half-life of about 4 quarters |
-| Does the 2-year yield price the policy path? | Yes. The 2y–fed funds spread predicts the next 12 months' change in fed funds (β = 1.28, HAC SE 0.29, R² = 0.31, right direction in 66% of 431 months). The 12-month outcomes overlap, so standard errors use Newey-West with 12 lags, and R² from overlapping windows overstates the independent evidence |
+| Does the 2-year yield price the policy path? | Yes. The 2y–fed funds spread predicts the next 12 months' change in fed funds (β = 1.28, HAC SE 0.29, R² = 0.31, right direction in 66% of 431 months). The 12-month outcomes overlap, so standard errors use Newey-West with 12 lags, and R² from overlapping windows overstates the independent evidence. **Out of sample:** fit on 1990–2006 only, then tested on 2008–2026 (215 months), the spread still explains 16% of the variation in rate changes (OOS R² 0.16) and calls the direction right in 72% of months when rates moved |
 | Yield-curve inversions | All 4 inversions from 1978 to 2007 came 13–22 months before a recession. The 2022–24 inversion (26 months, as low as −0.93 pts) was the longest and deepest since the early 1980s |
 | Latest reading (Oct 2026) | Fed funds 3.88% vs. a Taylor rate of 6.2% with r* = 2%, or 4.7% with r* = 0.5%. The verdict depends heavily on the neutral rate |
 
@@ -37,7 +37,7 @@ How closely has the Federal Reserve followed a simple policy rule, how fast does
 ```bash
 pip install -r requirements.txt
 python run_analysis.py   # writes output/results.json and charts/
-pytest -q                # 9 tests
+pytest -q                # 10 tests
 ```
 
 Data: FRED, Federal Reserve Bank of St. Louis (FEDFUNDS, PCEPILFE, UNRATE, NROU, DGS2, DGS10), downloaded December 2026.

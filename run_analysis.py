@@ -34,6 +34,7 @@ def main():
     rf = A.reaction_function(df)
     inv = A.inversion_episodes(df)
     path = A.two_year_predicts_path(df)
+    oos = A.two_year_out_of_sample(df)
     sahm = A.sahm_indicator(df)
     last = s.iloc[-1]
 
@@ -51,6 +52,7 @@ def main():
                                         for k, v in rf.items() if k != "result"},
         "inversions": inv.round(2).to_dict(orient="records"),
         "two_year_predicts_12m_ff_change": {k: round(float(v), 3) for k, v in path.items()},
+        "two_year_out_of_sample": {k: (v if isinstance(v, str) else round(float(v), 3)) for k, v in oos.items()},
         "sahm_max_after_2022_inversion": round(float(sahm["2022-07":].max()), 2),
         "unemployment_range_after_2022_inversion": [float(df.loc["2022-07":, "u"].min()),
                                                     float(df.loc["2022-07":, "u"].max())],

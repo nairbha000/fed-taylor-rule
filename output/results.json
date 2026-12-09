@@ -162,6 +162,14 @@
     "corr": 0.555,
     "direction_hit": 0.664
   },
+  "two_year_out_of_sample": {
+    "split": "2008-01-01",
+    "train_n": 204.0,
+    "test_n": 215.0,
+    "beta_train": 1.182,
+    "oos_r2": 0.155,
+    "direction_hit_when_rates_moved": 0.722
+  },
   "sahm_max_after_2022_inversion": 0.57,
   "unemployment_range_after_2022_inversion": [
     3.4,
