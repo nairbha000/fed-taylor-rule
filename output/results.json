@@ -103,6 +103,11 @@
   ],
   "reaction_function_1990_2008": {
     "n_quarters": 74.0,
+    "lr_pi_p_one_sided_vs_1": 0.246,
+    "lr_pi_ci95": [
+      0.419,
+      2.211
+    ],
     "rho": 0.848,
     "b_pi": 0.2,
     "b_y": 0.171,

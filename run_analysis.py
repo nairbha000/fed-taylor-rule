@@ -47,7 +47,8 @@ def main():
                                         for r in (0.5, 1.0, 2.0)}},
         "months_more_than_2pts_below_rule": int((s.dev < -2).sum()), "months_total": len(s),
         "episodes": ep.round(2).reset_index().to_dict(orient="records"),
-        "reaction_function_1990_2008": {k: round(float(v), 3) for k, v in rf.items() if k != "result"},
+        "reaction_function_1990_2008": {k: ([round(float(x), 3) for x in v] if isinstance(v, tuple) else round(float(v), 3))
+                                        for k, v in rf.items() if k != "result"},
         "inversions": inv.round(2).to_dict(orient="records"),
         "two_year_predicts_12m_ff_change": {k: round(float(v), 3) for k, v in path.items()},
         "sahm_max_after_2022_inversion": round(float(sahm["2022-07":].max()), 2),

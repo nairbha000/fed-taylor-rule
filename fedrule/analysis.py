@@ -59,7 +59,10 @@ def reaction_function(df: pd.DataFrame, start="1990-01-01", end="2008-09-01"):
     # delta-method SE for the long-run inflation response
     g = np.array([0.0, res.params["infl"] / (1 - rho) ** 2, 1 / (1 - rho), 0.0])
     se_lr_pi = float(np.sqrt(g @ res.cov_params().values @ g))
-    return {"n_quarters": int(res.nobs), "rho": rho, "b_pi": res.params["infl"], "b_y": res.params["y_gap"],
+    from scipy.stats import norm
+    p_gt_1 = float(1 - norm.cdf((lr_pi - 1) / se_lr_pi))
+    return {"n_quarters": int(res.nobs), "lr_pi_p_one_sided_vs_1": p_gt_1,
+            "lr_pi_ci95": (lr_pi - 1.96 * se_lr_pi, lr_pi + 1.96 * se_lr_pi), "rho": rho, "b_pi": res.params["infl"], "b_y": res.params["y_gap"],
             "lr_pi": lr_pi, "lr_pi_se": se_lr_pi, "lr_y": lr_y, "r2": res.rsquared,
             "half_life_q": float(np.log(0.5) / np.log(rho)), "result": res}
 

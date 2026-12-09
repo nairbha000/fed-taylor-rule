@@ -44,10 +44,13 @@ def test_2022_was_far_below_rule(df):
     assert df.loc["2022", "dev"].min() < -9
 
 
-def test_reaction_function_satisfies_taylor_principle(df):
+def test_reaction_function_estimate(df):
     rf = A.reaction_function(df)
     assert 0 < rf["rho"] < 1
-    assert rf["lr_pi"] > 1
+    lo, hi = rf["lr_pi_ci95"]
+    assert lo < rf["lr_pi"] < hi
+    # point estimate above 1, but not significantly so
+    assert rf["lr_pi"] > 1 and rf["lr_pi_p_one_sided_vs_1"] > 0.05
 
 
 def test_known_inversions_found(df):
