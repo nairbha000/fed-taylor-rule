@@ -18,6 +18,20 @@ How closely has the Federal Reserve followed a simple policy rule, how fast does
 | Yield-curve inversions | All 4 inversions from 1978 to 2007 came 13–22 months before a recession. The 2022–24 inversion (26 months, as low as −0.93 pts) was the longest and deepest since the early 1980s |
 | Latest reading (Oct 2026) | Fed funds 3.88% vs. a Taylor rate of 6.2% with r* = 2%, or 4.7% with r* = 0.5%. The verdict depends heavily on the neutral rate |
 
+## Charts
+
+**Policy stance vs. the rule.** Bars below zero mean the fed funds rate sat below the Taylor rule (looser than the rule). The 2003–05 and 2021–22 episodes stand out.
+
+![Deviation from the Taylor rule](charts/deviation.png)
+
+**The 2-year yield prices the policy path.** Each dot is a month: the 2-year yield minus fed funds against the change in fed funds over the next 12 months.
+
+![2-year spread vs. next-12-month rate change](charts/two_year_path.png)
+
+**The 2s10s curve and recessions.** Shaded bands are NBER recessions; orange marks inversions.
+
+![2s10s slope](charts/yield_curve.png)
+
 ## Method
 
 - **Inflation:** core PCE price index, year-over-year (`PCEPILFE`).
