@@ -1,5 +1,7 @@
 # Fed Policy vs. the Taylor Rule (1990–2026)
 
+[![tests](https://github.com/nairbha000/fed-taylor-rule/actions/workflows/tests.yml/badge.svg)](https://github.com/nairbha000/fed-taylor-rule/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.11-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 How closely has the Federal Reserve followed a simple policy rule, how fast does it adjust, and what do Treasury yields say about where policy is going? This project answers those questions with FRED data through late 2026.
 
 ![Fed funds vs. rules](charts/ff_vs_rules.png)
